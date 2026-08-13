@@ -21,11 +21,11 @@ body {
         border-radius: 18px;
         max-width: 1024px;
         width: 80%;
-        max-height: 875px;
-        height: 80%;
+        max-height: 924px;
+        height: 84%;
         position: relative;
         top: 4%;
-        z-index: 0;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
     }
 
     figure {
@@ -80,14 +80,45 @@ body {
                 cursor: pointer;
             }
         }
+
+        .social-icons {
+            display: flex;
+            gap: 16px;
+
+            a {
+                display: inline-block;
+                width: 24px;
+                height: 24px;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: contain;
+                }
+            }
+        }
     }
 
     footer {
         position: fixed;
         bottom: 10px;
-        font-weight: 300
+        font-weight: 300;
+        font-size: 0.8rem;
+    }
+
+    .background-image {
+        position: fixed;
+        top: 2%;
+        max-width: 1600px;
+        width: 95%;
+        max-height: 350px;
+        height: 100%;
+        background-image: url("/assets/pattern.png");
+        background-size: cover;
+        background-position: center;
+        border-radius: 18px;
+        border: 1px solid #626262;
+        z-index: -1;
     }
 
 }
-
-@media screen and (max-width: 500px) {}
